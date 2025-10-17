@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Leather Handbag",
+      "price": 120,
+      "category": "Bags",
+      "description": "High-quality leather handbag perfect for daily use. Features a spacious interior with multiple compartments and durable leather construction.",
+      "images": ["/images/handbag1.jpg", "/images/handbag2.jpg"]
+    },
+    {
+      "id": "2",
+      "name": "Backpack Pro",
+      "price": 85,
+      "category": "Bags",
+      "description": "Professional backpack with laptop compartment and ergonomic design. Perfect for work or travel.",
+      "images": ["/images/backpack1.jpg", "/images/backpack2.jpg"]
+    },
+    {
+      "id": "3",
+      "name": "Summer Sunglasses",
+      "price": 45,
+      "category": "Accessories",
+      "description": "UV protection sunglasses with premium lens quality. Stylish and durable.",
+      "images": ["/images/sunglasses1.jpg", "/images/sunglasses2.jpg"]
+    },
+    {
+      "id": "4",
+      "name": "Wool Scarf",
+      "price": 35,
+      "category": "Accessories",
+      "description": "Soft wool scarf in neutral tones. Keeps you warm and adds elegance to any outfit.",
+      "images": ["/images/scarf1.jpg", "/images/scarf2.jpg"]
+    },
+    {
+      "id": "5",
+      "name": "Canvas Shoes",
+      "price": 65,
+      "category": "Footwear",
+      "description": "Comfortable canvas shoes suitable for casual wear. Durable and breathable material.",
+      "images": ["/images/shoes1.jpg", "/images/shoes2.jpg"]
+    },
+    {
+      "id": "6",
+      "name": "Leather Boots",
+      "price": 150,
+      "category": "Footwear",
+      "description": "Premium leather boots with excellent support and style. Great for any season.",
+      "images": ["/images/boots1.jpg", "/images/boots2.jpg"]
+    }
+  ]
+}
